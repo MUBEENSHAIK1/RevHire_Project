@@ -1,6 +1,13 @@
 package com.revhire.dao;
 
 import java.sql.Connection;
+
+
+
+
+
+
+
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 
@@ -47,6 +54,10 @@ public class AuthDAO {
             }
         }
     }
+    
+    
+    
+    
 
     // ---------------- LOGIN USER ----------------
     public static User loginUser(String email, String password) {
@@ -174,5 +185,9 @@ public class AuthDAO {
         }
     }
 
+    
+    
+    
+ 
 
 }

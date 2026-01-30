@@ -10,7 +10,7 @@ public class Job {
     private int experience;
     private String employerEmail;
 
-    //  JDBC CONSTRUCTOR (MANDATORY)
+    //  JDBC CONSTRUCTOR 
     public Job(int jobId, String title, String company,
                String location, String jobType,
                int experience, String employerEmail) {

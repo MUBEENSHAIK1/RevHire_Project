@@ -8,21 +8,6 @@ import com.revhire.service.NotificationService;
 
 public class ApplicationService {
 
-    // ---------------- APPLY FOR JOB ----------------
-//    public static void applyForJob(int jobId, String email) {
-//
-//        boolean success = ApplicationDAO.applyForJob(jobId, email);
-//
-//        if (success) {
-//            System.out.println("Application submitted successfully!");
-//            NotificationService.addNotification(
-//                email,
-//                "You applied for Job ID: " + jobId
-//            );
-//        } else {
-//            System.out.println("Application failed!");
-//        }
-//    }
 	
 	public ApplicationService(ApplicationDAO applicationDAO,
 			NotificationService notificationService) {

@@ -1,0 +1,12 @@
+2026-01-30 10:03:35 INFO  com.revhire.service.AuthService - Register attempt for email: Sai@gmail.com
+2026-01-30 10:03:36 INFO  com.revhire.service.AuthService - Registration successful for email: Sai@gmail.com
+2026-01-30 10:06:29 INFO  com.revhire.service.AuthService - Login attempt for email: sai@gmail.com
+2026-01-30 10:06:29 WARN  com.revhire.service.AuthService - Login failed for email: sai@gmail.com
+2026-01-30 10:07:00 INFO  com.revhire.service.AuthService - Login attempt for email: sai@gmail.com
+2026-01-30 10:07:00 WARN  com.revhire.service.AuthService - Login failed for email: sai@gmail.com
+2026-01-30 10:08:06 INFO  com.revhire.service.AuthService - Login attempt for email: Sai@gmail.com
+2026-01-30 10:08:06 INFO  com.revhire.service.AuthService - Login successful for email: Sai@gmail.com
+2026-01-30 10:22:36 INFO  com.revhire.service.AuthService - Forgot password attempt for email: Sai@gmail.com
+2026-01-30 10:22:36 INFO  com.revhire.service.AuthService - Password reset successful for email: Sai@gmail.com
+2026-01-30 10:49:52 INFO  com.revhire.service.AuthService - Login attempt for email: mubeensk196@gmail.com
+2026-01-30 10:49:52 INFO  com.revhire.service.AuthService - Login successful for email: mubeensk196@gmail.com
